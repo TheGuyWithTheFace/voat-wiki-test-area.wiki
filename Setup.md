@@ -1,1 +1,1 @@
-Welcome to the voat-wiki-test-area wiki!
+This page will explain how to get Voat running on your machine.
