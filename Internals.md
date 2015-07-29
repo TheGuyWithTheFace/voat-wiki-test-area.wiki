@@ -1,0 +1,1 @@
+This page will provide a broad overview of Voat's internals - what classes have the most logic? What layers control interacting with the user, saving data, etc.
