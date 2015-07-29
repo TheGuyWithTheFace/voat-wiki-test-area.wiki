@@ -4,6 +4,6 @@ The aim of this guide is to help you understand how Voat works at a broad level,
 
 But first, if you are trying to get Voat running locally, see our [[Setup guide| Setup]].
 
-To see what classes are used for a specific task or page, see our [[Usages guide | Uses]].
+To see what classes are used for a specific task or page, see our [[Usages guide | Usages]].
 
 For a general walkthrough of how voat works, see our [[Voat Internals guide | Internals]].
